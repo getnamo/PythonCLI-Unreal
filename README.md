@@ -7,7 +7,7 @@ Scripts run **out of process**: e.g. a crash in a native ML library never takes 
 
 It's the base for [TensorFlow-Unreal](https://github.com/getnamo/TensorFlow-Unreal) 2.0 and [PyTorch-Unreal](https://github.com/getnamo/pytorch-unreal).
 
-Status: **0.5.0 (beta)**. Win64 tested in the editor and in packaged builds; Linux x86_64 tested in packaged builds (0.4.0).
+Status: **0.6.0 (beta)** for Unreal Engine 5.9.
 
 | Piece | What it is |
 |---|---|

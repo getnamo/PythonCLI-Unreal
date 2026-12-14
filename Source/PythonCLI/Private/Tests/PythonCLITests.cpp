@@ -315,7 +315,9 @@ bool FPythonReloadTest::RunTest(const FString&)
 IMPLEMENT_SIMPLE_AUTOMATION_TEST(FPythonLoadErrorTest, "PythonCLI.Component.LoadError", PythonCLITests::Flags)
 bool FPythonLoadErrorTest::RunTest(const FString&)
 {
+	// Import errors can arrive through both component and process logging.
 	AddExpectedMessage(TEXT("[python tests/scripts/broken.py]"), ELogVerbosity::Error, EAutomationExpectedMessageFlags::Contains, -1, false);
+	AddExpectedMessage(TEXT("[python] "), ELogVerbosity::Error, EAutomationExpectedMessageFlags::Contains, -1, false);
 	TSharedRef<FEnv> E = MakeShared<FEnv>();
 	E->Create();
 	UPythonTestReceiver* R = nullptr;

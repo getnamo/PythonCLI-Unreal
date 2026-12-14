@@ -1,7 +1,7 @@
 {
 	"FileVersion": 3,
-	"Version": 5,
-	"VersionName": "0.5.0",
+	"Version": 6,
+	"VersionName": "0.6.0",
 	"FriendlyName": "Python CLI",
 	"Description": "Embedded portable Python with a per-project venv (uv). Run Python scripts out of process from components, stream events, binary and tensors both ways, and call Python functions with replies.",
 	"Category": "Scripting",
@@ -10,7 +10,7 @@
 	"DocsURL": "",
 	"MarketplaceURL": "",
 	"SupportURL": "",
-	"EngineVersion": "5.8.0",
+	"EngineVersion": "5.9.0",
 	"CanContainContent": true,
 	"IsBetaVersion": true,
 	"IsExperimentalVersion": false,
